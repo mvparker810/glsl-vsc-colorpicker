@@ -1,0 +1,35 @@
+{
+  "name": "glsl-colorpicker",
+  "displayName": "GLSL Color Picker",
+  "description": "VSC color picker support for GLSL vec3/4s",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["Other"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/placeholder/glsl-colorpicker"
+  },
+  "license": "MIT",
+  "activationEvents": ["onLanguage:glsl", "onLanguage:vert", "onLanguage:frag"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "glsl",
+        "extensions": [".glsl", ".vert", ".frag", ".geom", ".tesc", ".tese", ".comp"]
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.75.0",
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
